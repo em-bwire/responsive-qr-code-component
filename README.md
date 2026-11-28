@@ -1,5 +1,13 @@
 # Frontend Mentor - QR code component
 
+
+
+## Project metadata
+
+**About:** A responsive QR-code component built for a Frontend Mentor challenge.  
+**Tech stack:** HTML, CSS  
+**Version:** Not declared in a project manifest; no Git tag was found.
+
 ![Design preview for the QR code component coding challenge](./preview.jpg)
 
 ## Welcome! 👋
